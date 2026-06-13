@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-migration-demo",
+  "version": "1.0.0",
+  "description": "Demo workspace for agy CLI migration",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
